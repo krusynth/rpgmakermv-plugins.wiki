@@ -8,7 +8,7 @@ Once you have created your faction icons file, move it to the `img/system/` dire
 
 ![Icons example file](img/Kru_Reputation/Glyphs.png)
 
-Next, after installing the plugin, click on the plugin name in RPG Maker MV's plugin manager to bring up the configuration page. Click on the `Icons` element and then choose the location of your faction icons file.  You should also set the icon size if you're not using the default.
+Next, after installing the plugin, click on the plugin name in RPG Maker MV's plugin manager to bring up the configuration page. Click on the `Icons` element and then choose the location of your faction icons file.  You should also set the icon size if you're not using the default. In this example, my icons are 64x64, so I set `64` for my Icon Size.
 
 ![General Configuration](img/Kru_Reputation/config.png)
 
