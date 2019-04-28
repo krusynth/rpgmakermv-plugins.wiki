@@ -19,3 +19,7 @@ By default, the icons will be used in the same order as the factions appear in y
 Then, use the interface to pick the variable associated with the faction you wish to customize, and then choose the index of the icon, again counting from left to right, top to bottom in your faction icons file.  Click OK to save, and it should add a line to the list something like:
 
 `{"Faction": "5", "Icon": "1"}`
+
+The final result should look like this:
+
+![Custom Icons Configuration](img/Kru_Reputation/done.png)
