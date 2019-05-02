@@ -1,5 +1,3 @@
-# Kru_Reputation
-
 [download](https://raw.githubusercontent.com/krues8dr/rpgmakermv-plugins/master/Kru_Reputation.js)
 
 [live demo](https://games.krues8dr.com/demo/Kru_Reputation/)
