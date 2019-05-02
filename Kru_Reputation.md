@@ -4,7 +4,7 @@
 
 [live demo](https://games.krues8dr.com/demo/Kru_Reputation/)
 
-![Icons example file](img/Kru_Reputation/reputation-1.png)
+![Icons example file](img/Kru_Reputation/reputation-1.jpg)
 
 This plugin keeps track of your party's reputation with various groups or factions. It also allows for discount prices in shops based on your reputation.
 
