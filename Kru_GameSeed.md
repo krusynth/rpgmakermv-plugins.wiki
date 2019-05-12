@@ -10,18 +10,27 @@ such as determining whether the east path or west path is blocked.
 
 To make events that block paths, we'll use
 [Hime's Custom Page Conditions](http://himeworks.com/2015/10/custom-page-conditions-mv/),
-which will allow us to have events that appear or disappear based on our seed.
+which will allow us to have events that appear or disappear based on custom
+conditions - in this case, our seed's value.
 
-First, create all of the events that may potentially be blocking.
+First, we create all of the events that may potentially block our paths.
 
 ![Icons example file](img/Kru_GameSeed/event-setup.png)
 
-If we have several paths that we want to decide between evenly, we set one to check
-for the _modulus_ of the seed divided by the number of paths. The first path will
-check modulus == 0, the second will check modulus == 1, and so on.  Alternatively,
-we can weight the modulus check - below we're dividing by 10 and then checking
-if the modulus is greater than 5 or not, but we could weight one heavier by
-setting this number lower or higher.
+If we have several paths that we want to block, and we want to decide between
+them evenly, we set one to check for the _modulus_ of the seed divided by the
+number of paths. The first path will check modulus == 0, the second will check
+modulus == 1, and so on.  We use the Event Command for Conditional Branch (tab
+1) testing with a Script (tab 4) using a value such as the following, where `3`
+is the total number of paths and `2` is the number of this specific event path.
+
+```
+seedTest(3) == 2
+```
+
+Alternatively, we can weight the modulus check - below we're dividing by 10 and
+then checking if the modulus is greater than 5 or not, but we could weight one
+heavier by setting this number lower or higher.
 
 ![Icons example file](img/Kru_GameSeed/event-config.png)
 
